@@ -1,0 +1,13 @@
+Third-party components used by the Mintleaf Audio plug-ins
+
+- JUCE 7.0.12 (https://juce.com) - application / plug-in framework.
+  Used under the JUCE 7 licence terms in JUCE_LICENSE.md: the JUCE 7 End-User Licence Agreement
+  (Personal / Indie / Pro tiers, with revenue limits) or the GNU GPL v3. Selling these plug-ins requires
+  staying within the terms of the JUCE tier you hold, or releasing the source under the GPL v3.
+- Steinberg VST3 SDK (bundled with JUCE) - see VST3_SDK_LICENSE.txt.
+  VST is a registered trademark of Steinberg Media Technologies GmbH.
+- CMU Pronouncing Dictionary (English pronunciation) - BSD licence, see CMU_Pronouncing_Dictionary_BSD.txt.
+- FluidR3 GM SoundFont (sampled piano / keys) - MIT licence, see FluidR3_GM_SoundFont_MIT.txt.
+- Carlito font (UI text) - SIL Open Font License 1.1, see Carlito_Font_OFL.txt.
+- Steinberg ASIO SDK (ASIO driver support in the standalone apps) - used under the GNU GPL v3 option of its
+  dual licence, see ASIO_SDK_LICENSE.txt. ASIO is a trademark of Steinberg Media Technologies GmbH.
