@@ -120,5 +120,7 @@ Nocturne Piano
 
 라이선스
 --------
+이 악기들은 GNU GPL v3 라이선스로 배포됩니다(LICENSES\GNU_GPL_v3.txt).
+소스 코드: https://github.com/bluu704/Lalapi
 LICENSES 폴더를 보세요. JUCE 프레임워크, VST3 SDK, CMU 발음 사전(BSD),
 FluidR3 GM 사운드폰트(MIT), Carlito 글꼴(SIL OFL 1.1), Steinberg ASIO SDK(GPLv3)를 사용했습니다.

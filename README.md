@@ -52,8 +52,13 @@ packaging/  install / uninstall scripts, Korean user guide, third-party licences
 tests/      offline render / screenshot / stress harness (Linux, -DMINT_BUILD_TESTS=ON)
 ```
 
+## License
+
+Copyright (C) 2026 bluu704. This project is free software: you can redistribute it and/or modify it under the
+terms of the **GNU General Public License version 3** (see [`LICENSE`](LICENSE)). It comes with no warranty.
+
 ## Third-party components
 
 JUCE 7.0.12, Steinberg VST3 SDK, Steinberg ASIO SDK (GPLv3 option, downloaded at build time), CMU Pronouncing
 Dictionary (BSD), FluidR3 GM SoundFont (MIT), Carlito font (SIL OFL 1.1). See [`packaging/LICENSES`](packaging/LICENSES).
-JUCE and the Steinberg SDKs are used under their GPLv3 terms unless you hold the respective commercial licences.
+JUCE, the VST3 SDK and the ASIO SDK are used under their GPLv3 terms, which is why this project is GPLv3 as well.

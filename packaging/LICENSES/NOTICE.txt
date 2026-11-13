@@ -1,3 +1,7 @@
+Mintleaf Audio instruments (LALAPI Voice, LALAPI Guitar, UTA Stomp, Nocturne Piano)
+Licensed under the GNU General Public License version 3 - see GNU_GPL_v3.txt.
+Source code: https://github.com/bluu704/Lalapi
+
 Third-party components used by the Mintleaf Audio plug-ins
 
 - JUCE 7.0.12 (https://juce.com) - application / plug-in framework.

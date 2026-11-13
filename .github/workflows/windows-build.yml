@@ -72,6 +72,7 @@ jobs:
           done
           cp packaging/install.bat packaging/uninstall.bat packaging/README_KO.txt "$D/"
           cp -r packaging/LICENSES "$D/"
+          cp LICENSE "$D/LICENSES/GNU_GPL_v3.txt"
           cp deps/asiosdk/common/LICENSE.txt "$D/LICENSES/ASIO_SDK_LICENSE.txt" || true
           (cd dist && zip -qr9 Mintleaf_Audio_Win64.zip Mintleaf_Audio_Win64)
           ls -la dist
