@@ -79,9 +79,9 @@ jobs:
 
       - uses: actions/upload-artifact@v4
         with:
+          retention-days: 3
           name: Mintleaf_Audio_Win64
           path: dist/Mintleaf_Audio_Win64
-          retention-days: 30
 
       - name: Attach to release (version tags only)
         if: startsWith(github.ref, 'refs/tags/v')
